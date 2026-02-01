@@ -1,0 +1,60 @@
+nav {
+	background-color: darkblue;
+	padding: 10px;
+	text-align: center;
+	border-radius: 200px;
+	width: 50%;
+}
+nav a {
+	background-color: blue;
+	color: white;
+	font-weight: bold;
+	border-radius: 8px ;
+	padding: 8px 15px;
+	text-decoration: none;
+	
+}
+nav a:hover {
+	background-color: greenyellow;
+	color: green;
+	
+}
+
+
+body {
+
+	background-color: lightgray;
+	font-family: arial;
+
+}
+figure img {
+   border-radius: 8px;
+   border: 2px solid darkgray;
+}
+figcaption {
+   font-style: italic;
+  margin-top: 5px;
+
+}
+footer {
+	margin-top: 30px;
+	color: white;
+	background-color: grey;
+	padding: 10px;
+	text-align: center;
+	border-radius: 200px;
+	width: 50%;
+
+	table{
+		border-collapse: collapse;
+		width: 100%;
+	}
+	th, td {
+          border: 1px solid darkgray;
+          padding: 8px;
+
+	}
+	th {
+		background-color: blueviolet;
+		text-align: left;
+	}

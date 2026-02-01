@@ -1,0 +1,44 @@
+body{
+	margin: 0;
+	font-family: arial;
+    background-color: lightgray;
+    color: whitesmoke;
+}
+form{
+	max-width: 500px;
+	margin: 30px auto;
+	padding: 20px;
+	background-color: white;
+	border-radius: 8px;
+
+}
+fieldset{
+	border: 2px solid dimgray;
+	border-radius: 8px;
+	padding: 20px;
+}
+legend{
+	font-weight: bold;
+	color: blue;
+}
+input, select{
+	width: 70%;
+	padding: 8px;
+	margin: 8px 0;
+	border: 1px sold darkgrey;
+	border-radius: 5px;
+
+}
+button{
+	background-color: blueviolet;
+	color: white;
+	padding: 10px 20px;
+	border: none;
+	border-radius: 5px;
+	font-weight: bold;
+	cursor: pointer;
+
+}
+button:hover{
+	background-color: greenyellow;
+}
